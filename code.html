@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Brewkada Coffee Co. | Edmonton</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&amp;family=Plus+Jakarta+Sans:wght@300..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "matcha-accent": "#74A12E",
+                        "on-tertiary-container": "#a8a39c",
+                        "background": "#fff8f5",
+                        "on-secondary-container": "#765f3d",
+                        "on-primary": "#ffffff",
+                        "cinnamon": "#8B5A2B",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#725a42",
+                        "on-surface": "#1e1b19",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#584324",
+                        "tertiary-fixed": "#e7e2d9",
+                        "on-secondary-fixed": "#281801",
+                        "tertiary-fixed-dim": "#cbc6bd",
+                        "primary-fixed-dim": "#e1c1a4",
+                        "inverse-on-surface": "#f7efeb",
+                        "espresso": "#2C1E12",
+                        "outline-variant": "#d2c4ba",
+                        "primary-fixed": "#fedcbe",
+                        "surface-container-highest": "#e8e1dd",
+                        "primary-container": "#4b3621",
+                        "secondary": "#725a39",
+                        "on-tertiary-fixed-variant": "#494640",
+                        "inverse-primary": "#e1c1a4",
+                        "surface": "#fff8f5",
+                        "surface-bright": "#fff8f5",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#faf2ee",
+                        "secondary-fixed": "#feddb3",
+                        "on-background": "#1e1b19",
+                        "primary": "#33210d",
+                        "latte-foam": "#FFF9F2",
+                        "on-primary-fixed-variant": "#59422c",
+                        "on-surface-variant": "#4e453d",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#bd9f83",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e8e1dd",
+                        "outline": "#80756c",
+                        "surface-dim": "#e0d9d5",
+                        "secondary-fixed-dim": "#e1c299",
+                        "surface-container-high": "#eee7e3",
+                        "tertiary": "#26241f",
+                        "secondary-container": "#fbdbb0",
+                        "tertiary-container": "#3c3a34",
+                        "on-primary-fixed": "#291806",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#33302d",
+                        "surface-container": "#f4ece9",
+                        "on-tertiary-fixed": "#1d1b16"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "container-max": "1280px",
+                        "section-gap-desktop": "120px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "base": "8px",
+                        "section-gap-mobile": "64px"
+                    },
+                    fontFamily: {
+                        "headline-lg-mobile": ["Bricolage Grotesque"],
+                        "headline-md": ["Bricolage Grotesque"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "display-lg": ["Bricolage Grotesque"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Bricolage Grotesque"]
+                    },
+                    fontSize: {
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg": ["40px", { "lineHeight": "1.2", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-balance {
+            text-wrap: balance;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- Navigation -->
+<header class="bg-surface/90 backdrop-blur-md text-primary font-headline-md text-headline-md font-label-md text-label-md full-width top-0 sticky border-b border-outline-variant/30 shadow-sm z-50 transition-all duration-300" id="main-nav">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto py-4">
+<a class="font-headline-lg text-headline-lg text-primary uppercase tracking-tighter hover:opacity-80 transition-all" href="#">Brewkada Coffee Co.</a>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#menu">Menu</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#about">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#location">Location</a>
+<a class="bg-primary-container text-on-primary font-label-md text-label-md px-6 py-3 rounded-full hover:opacity-90 scale-95 active:scale-100 transition-transform" href="#order">Order Now</a>
+</nav>
+<button aria-label="Open Menu" class="md:hidden text-primary hover:opacity-80 transition-all p-2">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex items-center pt-20 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent z-10 md:w-2/3"></div>
+<img alt="Stacked Coffee Cups" class="w-full h-full object-cover object-right md:object-center" data-alt="A vertical stack of four disposable coffee cups, held by two people's hands against a soft, draped fabric background. The cups alternate between deep brown and cream colors, featuring the 'Brewkada Coffee Co.' logo. The lighting is soft and studio-like, emphasizing the smooth textures of the cups and the warmth of the scene." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBL_E2W9Ytyd9CayM9OHJv0BnimTpP73P-OWqB97BIz0nWJ20_pLiDZSuT0wA-ukQUzj3Ls7ZoKxKCw87etkOar-N_ZJA0lw7kDqpdXt17M2L4r5X4b0TbaF-4azB8eDC0EwNi6LTW7rQH8-ha_y3L4RwYUVPBLCiOGPek7xUxy4iitux8R2uEuALB83W1PQ3GXRCsDRmrJMgKjJMP7LtqVzC6f_JB6Sx_NvqgsfnOv22DQZd4QbF9ColZwpxAyKa3iS6r-orJLvQs"/>
+</div>
+<div class="relative z-10 w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto flex flex-col md:w-1/2">
+<span class="font-label-md text-label-md text-cinnamon uppercase tracking-widest mb-4">Edmonton, AB</span>
+<h1 class="font-display-lg text-display-lg text-primary mb-6 text-balance leading-tight">Your Community<br/>Coffee Connection.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-lg">Experience the warmth of local flavor. Handcrafted beverages and curated treats, designed to bring the neighborhood together.</p>
+<div class="flex gap-4">
+<a class="bg-primary-container text-on-primary font-label-md text-label-md px-8 py-4 rounded-full hover:-translate-y-1 hover:shadow-lg transition-all duration-300 ease-out text-center inline-flex items-center gap-2" href="#menu">
+                    Explore Menu
+                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Menu Highlights (Bento Grid) -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface-container-low px-margin-mobile md:px-gutter" id="menu">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Curated Signatures</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">From vibrant matcha creations to rich, comforting classics, our menu is a celebration of quality ingredients and artistic preparation.</p>
+</div>
+<a class="font-label-md text-label-md text-primary border border-outline px-6 py-3 rounded-full hover:bg-surface-variant transition-colors flex items-center gap-2" href="#">
+                    Full Menu <span class="material-symbols-outlined text-sm">restaurant_menu</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[400px]">
+<!-- Item 1: Large Feature -->
+<div class="md:col-span-2 relative rounded-xl overflow-hidden group bg-surface shadow-sm border border-outline-variant/20 hover:-translate-y-1 transition-transform duration-300">
+<img alt="Signature Drinks" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out" data-alt="An overhead view of a diverse selection of vibrant, handcrafted iced coffee and matcha beverages on a metallic surface. Drinks include a colorful sprinkle-topped latte, a bright green matcha drink with a unique mochi skewer, and another topped with large chunks of honeycomb candy. The lighting is bright and appetizing, highlighting the vivid colors and textures of the unique drink creations." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRXA4yOMFeCooPzIhXU8GWw-zwRkLPjBDnHKwnJQXtTImlu7TCwrjPwLrupcwe0Hkve8SHP7INpVm9Ic2PZqICsDT_p5GLhJehWeJgEa7If8ocY1HalsS-XmnZWM9HBiM51Jrv9EV7nJ0553Se_3refNLL4ZzYISST-T67Cnl2w_Pr4_5xMqF5lwvQYwgCDhtY9m4RF-ZAMvEZbjXoz17hijMEy7yxB1AFFP5dACl-F9FPWn19O5_Ix87EUJkYmsk48_i2KaQxUlw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<div class="flex gap-2 mb-3">
+<span class="bg-surface-container/90 backdrop-blur-sm text-primary font-label-md text-label-md px-3 py-1 rounded-full text-xs">Vibrant</span>
+<span class="bg-surface-container/90 backdrop-blur-sm text-primary font-label-md text-label-md px-3 py-1 rounded-full text-xs">Iced</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-primary mb-2">The Canvas Collection</h3>
+<p class="font-body-md text-body-md text-on-primary/90">Bold flavors, stunning visuals. Our seasonal iced lineup.</p>
+</div>
+</div>
+<!-- Item 2: Dessert Box -->
+<div class="relative rounded-xl overflow-hidden group bg-surface shadow-sm border border-outline-variant/20 hover:-translate-y-1 transition-transform duration-300">
+<img alt="Tiramisu Box" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out" data-alt="A clear, square plastic box containing a layered tiramisu dessert sits on a light-colored wooden table. A dark brown branded label reading 'Brewkada Coffee Co.' wraps over the lid. Dramatic, warm sunlight streams across the table, casting sharp, artistic shadows, including a hand gesturing peace or a V-sign. The mood is modern, sunny, and aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIJkMnluBgp2Dib3YrXE_RZvykqmEHNz7lLHxpADqObbvsj3uRV57a19hDbNXuO6A7BQ5nrka9D4RHE-l5XlXOkMQRWdUVFI6HRzCBeWY0tshFNIPY8NQk4Vfqo1_sYGcwkoNVZmlevMXFe3SS6p6plo8RJyrSwz7Dj9VgsqTXwdp_yRkl-j_prnFf6FKZakjfyd-Ved9vVedmJLAhltYyCVnNnY1WqTgEmnPqwRFC0xKJ2uikH8rjJPSILbkatrjkQ1xzQdBJQ1E"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full">
+<h3 class="font-headline-md text-headline-md text-on-primary mb-1">Classic Tiramisu</h3>
+<p class="font-body-md text-body-md text-on-primary/80">Espresso-soaked perfection.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About / Vibe Section (Asymmetric Layout) -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop px-margin-mobile md:px-gutter" id="about">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row items-center gap-12 md:gap-24">
+<div class="w-full md:w-1/2 relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden relative z-10 shadow-[0_8px_30px_rgba(75,54,33,0.08)]">
+<img alt="Holding Brewkada Coffee" class="w-full h-full object-cover" data-alt="A close-up of a person's hand holding a clear plastic cup filled with an iced latte. The person is wearing a black blazer over denim jeans, a gold watch, and several rings. They have decorated, painted fingernails. The cup features the black 'Brewkada Coffee Co.' logo. The background is a soft, neutral studio backdrop, emphasizing modern, stylish lifestyle aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLuiFUjP6JYWySQTMVX3RlAHABk8aDiFOCC43mN6oRIP-MU_R3y5BiG24VSD77yMQqBNGHYbdSjRV_GzLCGBO9UfXhjDE7HGo1_c4evjYS5XArZsMuTxqo0RfOS3ODzjz14tsDyl_e5BtdbnJPE4CyLcC0OrPfRAVuXUDCVfl6uQZLAu8Y_y4GIRojQtEcMp1i8yFfv71Dx8f6LndyT6-izYBZBaSyY9P9UCMG93iXVBRUKIE1hCYOaxz9t6eyl_ht0ru97e8nJV8"/>
+</div>
+<!-- Decorative element -->
+<div class="absolute -bottom-8 -right-8 w-64 h-64 bg-secondary-container/30 rounded-full blur-3xl -z-10 hidden md:block"></div>
+</div>
+<div class="w-full md:w-1/2">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">More Than Just a Cup.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6 text-balance">
+                        At Brewkada, we believe that coffee is a catalyst for connection. Located in the heart of Edmonton, our space is designed with 'Warm Minimalism'—a blend of clean aesthetics and cozy, tactile comfort.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 text-balance">
+                        Whether you're grabbing a meticulously crafted iced latte on the go or sharing one of our signature dessert boxes with friends, we're here to elevate your daily ritual.
+                    </p>
+<div class="grid grid-cols-2 gap-6 pt-6 border-t border-outline-variant/30">
+<div>
+<span class="block font-headline-md text-headline-md text-cinnamon mb-1">Local</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Proudly Edmonton</span>
+</div>
+<div>
+<span class="block font-headline-md text-headline-md text-cinnamon mb-1">Craft</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Quality Ingredients</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Location & Community -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface-container px-margin-mobile md:px-gutter" id="location">
+<div class="max-w-container-max mx-auto text-center">
+<span aria-hidden="true" class="material-symbols-outlined text-4xl text-cinnamon mb-4 block">location_on</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Find Your Space</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 max-w-2xl mx-auto">
+                Join us in our welcoming space in Edmonton. Bring your laptop, bring a friend, or just bring yourself.
+            </p>
+<div class="max-w-4xl mx-auto rounded-2xl overflow-hidden shadow-sm border border-outline-variant/20 bg-surface">
+<!-- Abstract Map/Location visual representation -->
+<div class="aspect-video bg-surface-dim relative flex items-center justify-center p-8">
+<img alt="Dessert Assortment" class="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-overlay" data-alt="A person wearing a black blazer holds a cluster of five clear, square plastic boxes containing various layered desserts close to their chest. The dessert boxes feature 'Brewkada Coffee Co.' branded labels. The desserts include layers of cream, cake, cookies like Oreo and Lotus Biscoff, and fruit fillings. The setting is intimate and focus is on the abundance and variety of the treats." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCME2GdSKuXWMsuGurQvYRT2kr9yTCd8RfYO6yuT4NH8Z8_Df6zZ2OfzTakNez--fHix5qDRujXIiZAfuKYmj4CmStInerLJJBdTclQ9XyQy3_YW7NhxUubTcZfBBdA1mdn56msOFMEp7Fpp1B3khgC05pxPDg12ovUFC0Owgurmapp1s6kgQQD2m4_h72F3GlC7kUWuIqkcYVXdI6Pk34Bu3QpvVxR_FoLfs2JSWkshMvmsHmgTNwL-Uf3G4mYdZbps7Xv75Sg8ZI"/>
+<div class="relative z-10 bg-surface/95 backdrop-blur-md p-8 rounded-xl max-w-sm border border-outline-variant/30 text-left">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Edmonton Flagship</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">123 Coffee Lane<br/>Edmonton, AB T5K 1X1</p>
+<div class="space-y-3 font-label-md text-label-md text-on-surface-variant">
+<div class="flex justify-between"><span>Mon - Fri</span> <span>7:00 AM - 7:00 PM</span></div>
+<div class="flex justify-between"><span>Sat - Sun</span> <span>8:00 AM - 6:00 PM</span></div>
+</div>
+<button class="mt-8 w-full bg-primary-container text-on-primary font-label-md text-label-md py-3 rounded-lg hover:opacity-90 transition-opacity flex justify-center items-center gap-2">
+                            Get Directions <span class="material-symbols-outlined text-sm">directions</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container font-body-md text-body-md font-label-md text-label-md full-width py-section-gap-mobile md:py-16 flat no shadows">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md text-on-primary text-center md:text-left">
+                BREWKADA<br/><span class="text-lg opacity-80 font-normal">COFFEE CO.</span>
+</div>
+<nav class="flex flex-wrap justify-center gap-6">
+<a class="text-on-primary/70 hover:text-on-primary hover:text-matcha-accent transition-colors" href="#menu">Menu</a>
+<a class="text-on-primary/70 hover:text-on-primary hover:text-matcha-accent transition-colors" href="#about">About</a>
+<a class="text-on-primary/70 hover:text-on-primary hover:text-matcha-accent transition-colors" href="#location">Location</a>
+<a class="text-on-primary/70 hover:text-on-primary hover:text-matcha-accent transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-primary/70 hover:text-on-primary hover:text-matcha-accent transition-colors" href="#">Contact</a>
+</nav>
+<div class="text-center md:text-right text-sm opacity-80">
+                © 2024 Brewkada Coffee Co. Edmonton, AB.
+            </div>
+</div>
+</footer>
+<script>
+        // Simple script for nav bar background shadow on scroll
+        const nav = document.getElementById('main-nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body></html>
